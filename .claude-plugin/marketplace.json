@@ -5,7 +5,7 @@
   "plugins": [
     {
       "name": "cupid",
-      "source": { "source": "url", "url": "https://github.com/peterblazejewicz/cupid-plugin.git", "ref": "v0.4.0" },
+      "source": { "source": "url", "url": "https://github.com/peterblazejewicz/cupid-plugin.git", "ref": "v0.6.0" },
       "description": "Restrains over-engineering in AI-written code with a short guard skill, and reviews changes against Dan North's CUPID properties.",
       "homepage": "https://github.com/peterblazejewicz/cupid-plugin",
       "license": "MIT"
