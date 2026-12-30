@@ -5,14 +5,14 @@
   "plugins": [
     {
       "name": "cupid",
-      "source": { "source": "github", "repo": "peterblazejewicz/cupid-plugin" },
+      "source": { "source": "github", "repo": "peterblazejewicz/cupid-plugin", "ref": "v0.4.0" },
       "description": "Restrains over-engineering in AI-written code with a short guard skill, and reviews changes against Dan North's CUPID properties.",
       "homepage": "https://github.com/peterblazejewicz/cupid-plugin",
       "license": "MIT"
     },
     {
       "name": "good-readme",
-      "source": { "source": "github", "repo": "peterblazejewicz/good-readme-plugin" },
+      "source": { "source": "github", "repo": "peterblazejewicz/good-readme-plugin", "ref": "v0.1.0" },
       "description": "Keeps README, CONTRIBUTING, ABOUT and other docs written for people clear and useful: a short guard skill while an agent writes them, and a review of existing text.",
       "homepage": "https://github.com/peterblazejewicz/good-readme-plugin",
       "license": "MIT"

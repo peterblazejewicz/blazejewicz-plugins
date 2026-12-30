@@ -19,10 +19,11 @@ plugins are in their own repositories.
 - **Never rename the marketplace.** Every install id ends in `@blazejewicz`.
 - **Change both lists together,** and the table in `README.md` with them. The
   descriptions are the ones in each plugin's `plugin.json`.
-- **No versions here.** Each plugin sets its version in its own manifests, so a
-  release needs no change in this repository.
-- **List a plugin only after its repository is public** and its default branch
-  holds the plugin.
+- **Every source names a release tag** in `ref`, so that users get releases and
+  never unfinished work from a plugin's `main`. Do not add `version`: the
+  plugin's own manifests hold it.
+- **A tag must be pushed before it is listed.** Otherwise installs fail. Check
+  with `git ls-remote --tags https://github.com/peterblazejewicz/<repository>`.
 - **Before you remove or rename a plugin,** read "Rename or remove a plugin" in
   the [Claude Code docs](https://code.claude.com/docs/en/plugins/host-marketplace).
 - **Validate:** `claude plugin validate . --strict`. It checks only the list for
@@ -30,6 +31,16 @@ plugins are in their own repositories.
 - **Test installs in a throwaway configuration,** not in the user's own: set
   `CLAUDE_CONFIG_DIR` for `claude`, or `COPILOT_HOME` and `COPILOT_CACHE_HOME`
   for `copilot`, to an empty folder outside the repository.
+
+## Releasing a plugin
+
+1. The plugin's repository comes first: version raised, merged to `main`, tag
+   `v<version>` pushed. Its `AGENTS.md` has the steps.
+2. Set `ref` to the new tag in both lists.
+3. Validate, and test the install in a throwaway configuration of each tool.
+4. After the push, users get the release the next time they update.
+
+A forgotten step 2 breaks nothing: users stay on the previous release.
 
 ## Git
 
