@@ -1,0 +1,4 @@
+# Agent and editor state
+.remember/
+.claude/settings.local.json
+.idea/
