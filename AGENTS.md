@@ -22,6 +22,10 @@ plugins are in their own repositories.
 - **Every source names a release tag** in `ref`, so that users get releases and
   never unfinished work from a plugin's `main`. Do not add `version`: the
   plugin's own manifests hold it.
+- **The list for Claude Code uses `url` sources with an `https://` address,** not
+  `github` ones. For a `github` source, `/plugin install` in a session fails for
+  users who have no GitHub SSH key
+  ([docs](https://code.claude.com/docs/en/plugins/host-marketplace)).
 - **A tag must be pushed before it is listed.** Otherwise installs fail. Check
   with `git ls-remote --tags https://github.com/peterblazejewicz/<repository>`.
 - **Before you remove or rename a plugin,** read "Rename or remove a plugin" in
