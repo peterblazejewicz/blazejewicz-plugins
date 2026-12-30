@@ -36,9 +36,10 @@ copilot plugin marketplace add peterblazejewicz/blazejewicz-plugins
 copilot plugin install cupid@blazejewicz
 ```
 
-Then add one line to your project's `AGENTS.md`. Without it, Copilot may not use
-the plugin while it writes. The line is in the README of
-[cupid](https://github.com/peterblazejewicz/cupid-plugin#install) and of
+Then add the plugin's own line to your project's `AGENTS.md`. Without it, Copilot
+may not use the plugin while it writes. Copy the line from the README of each
+plugin you install:
+[cupid](https://github.com/peterblazejewicz/cupid-plugin#install),
 [good-readme](https://github.com/peterblazejewicz/good-readme-plugin#github-copilot-cli).
 
 ### Antigravity
@@ -55,26 +56,22 @@ reports that the `marketplace.json` file is no longer present.
 
 ### Switch in Claude Code
 
-In a session, add this marketplace. Do not remove the old one first, even if an
-error message suggests it: that uninstalls cupid. The new one takes its place,
-and your installed plugin stays:
+Claude Code refuses a second marketplace with the same name. Remove the old one,
+which also uninstalls cupid, and install again.
+
+Run the commands in a terminal, in a folder that is not one of your projects. If
+a project's `.claude/settings.json` names this marketplace or cupid, `remove` also
+deletes those entries from that file:
 
 ```text
-/plugin marketplace add peterblazejewicz/blazejewicz-plugins
-```
-
-Only if Claude Code refuses that command, remove the old marketplace and install
-again:
-
-```text
-/plugin marketplace remove blazejewicz
-/plugin marketplace add peterblazejewicz/blazejewicz-plugins
-/plugin install cupid@blazejewicz
+claude plugin marketplace remove blazejewicz
+claude plugin marketplace add peterblazejewicz/blazejewicz-plugins
+claude plugin install cupid@blazejewicz
 ```
 
 If your project's `.claude/settings.json` names `peterblazejewicz/cupid-plugin`
 under `extraKnownMarketplaces`, change it there to
-`peterblazejewicz/blazejewicz-plugins`. The command does not change that file.
+`peterblazejewicz/blazejewicz-plugins`.
 
 ### Switch in GitHub Copilot CLI
 
