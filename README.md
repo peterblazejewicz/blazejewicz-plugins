@@ -7,6 +7,7 @@ marketplace called `blazejewicz`.
 |---|---|
 | [cupid](https://github.com/peterblazejewicz/cupid-plugin) | Keeps an agent from writing more code than you asked for, and reviews a finished change for needless complexity |
 | [good-readme](https://github.com/peterblazejewicz/good-readme-plugin) | Helps an agent write READMEs and other docs that a newcomer can use, and reviews existing ones |
+| [good-commit](https://github.com/peterblazejewicz/good-commit-plugin) | Keeps the commit messages an agent writes short and clear, and reviews the ones you have not pushed yet |
 
 This repository holds only the lists. Each plugin has its own repository, with
 its documentation, its code and its issues.
@@ -40,7 +41,8 @@ Then add the plugin's own line to your project's `AGENTS.md`. Without it, Copilo
 may not use the plugin while it writes. Copy the line from the README of each
 plugin you install:
 [cupid](https://github.com/peterblazejewicz/cupid-plugin#install),
-[good-readme](https://github.com/peterblazejewicz/good-readme-plugin#github-copilot-cli).
+[good-readme](https://github.com/peterblazejewicz/good-readme-plugin#github-copilot-cli),
+[good-commit](https://github.com/peterblazejewicz/good-commit-plugin#github-copilot-cli).
 
 ### Antigravity
 

@@ -15,6 +15,13 @@
       "description": "Keeps README, CONTRIBUTING, ABOUT and other docs written for people clear and useful: a short guard skill while an agent writes them, and a review of existing text.",
       "homepage": "https://github.com/peterblazejewicz/good-readme-plugin",
       "license": "MIT"
+    },
+    {
+      "name": "good-commit",
+      "source": { "source": "github", "repo": "peterblazejewicz/good-commit-plugin", "ref": "v0.1.0", "path": "copilot" },
+      "description": "Keeps commit messages readable for people: a short guard skill while an agent writes them, and a review of commits you have not pushed yet, with replacement messages.",
+      "homepage": "https://github.com/peterblazejewicz/good-commit-plugin",
+      "license": "MIT"
     }
   ]
 }
