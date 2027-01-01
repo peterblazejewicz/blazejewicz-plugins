@@ -11,7 +11,7 @@ plugins are in their own repositories.
 | Path | Purpose |
 |---|---|
 | `.claude-plugin/marketplace.json` | The list for Claude Code |
-| `.github/plugin/marketplace.json` | The list for GitHub Copilot CLI. Each source has `"path": "copilot"`, the folder of the Copilot plugin |
+| `.github/plugin/marketplace.json` | The list for GitHub Copilot CLI. Each source has `"path": "copilot"`, the folder of the Copilot plugin; good-adr has none, because its root is the plugin for all tools |
 | `README.md` | For people who want to install a plugin |
 
 ## Rules

@@ -22,6 +22,13 @@
       "description": "Keeps commit messages readable for people: a short guard skill while an agent writes them, and a review of commits you have not pushed yet, with replacement messages.",
       "homepage": "https://github.com/peterblazejewicz/good-commit-plugin",
       "license": "MIT"
+    },
+    {
+      "name": "good-adr",
+      "source": { "source": "github", "repo": "peterblazejewicz/good-adr-plugin", "ref": "v0.1.0" },
+      "description": "Keeps architecture decision records short and readable for people: a guard skill while an agent writes them, and a review of existing or proposed records.",
+      "homepage": "https://github.com/peterblazejewicz/good-adr-plugin",
+      "license": "MIT"
     }
   ]
 }
